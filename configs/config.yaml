@@ -1,0 +1,13 @@
+data:
+  input_path: data/raw/Simulation.xlsx
+  processed_path: data/processed/Simulation.csv
+
+model:
+  n_estimators: 200
+  random_state: 42
+
+pso:
+  target_power: 600
+
+prediction:
+  sample_input: [23.5, 60, 0.56, 65, 90, 33, 70, 41]
